@@ -94,6 +94,7 @@ def score(text):
     if len(text) > 1000:
         points -= 200                              # hard gate
     points -= abs(len(text) - 950) // 30           # complete, not padded
+    points += 3 if "rain lantern" in low else 0    # story object named
     return points
 
 
